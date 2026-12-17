@@ -1,0 +1,296 @@
+/* ==========================================================================
+   CampusPulse: Departmental Notice Board System
+   University ERP / Academic Intranet Stylesheet
+   Strict Anti-AI Design: Flat Academic Navy, Off-White Canvas, Crisp Borders
+   ========================================================================== */
+
+:root {
+    --cp-bg-canvas: #F4F6F9;
+    --cp-surface: #FFFFFF;
+    --cp-navy: #162B4D;
+    --cp-navy-dark: #0F1E36;
+    --cp-navy-soft: #EBF0F7;
+    --cp-border: #DEE2E6;
+    --cp-border-strong: #CBD5E1;
+    --cp-text-primary: #1E293B;
+    --cp-text-muted: #5A6778;
+    --cp-gold-rule: #B8860B;
+    --cp-pin-bg: #FFFBEB;
+    --cp-pin-border: #D97706;
+}
+
+html, body {
+    background-color: var(--cp-bg-canvas);
+    color: var(--cp-text-primary);
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Top Institutional Navbar */
+.cp-navbar {
+    background-color: var(--cp-navy);
+    border-bottom: 3px solid var(--cp-gold-rule);
+}
+
+.cp-navbar .navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: #FFFFFF;
+}
+
+.cp-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.82);
+    font-weight: 500;
+    padding: 0.55rem 0.9rem;
+    border-radius: 4px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.cp-navbar .nav-link:hover {
+    color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.cp-navbar .nav-link.active {
+    color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.16);
+    font-weight: 600;
+}
+
+/* Crisp ERP Cards & Panels */
+.cp-card {
+    background-color: var(--cp-surface);
+    border: 1px solid var(--cp-border);
+    border-radius: 4px;
+}
+
+.cp-card-header {
+    background-color: #F8FAFC;
+    border-bottom: 1px solid var(--cp-border);
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+    color: var(--cp-navy);
+    font-size: 0.92rem;
+}
+
+/* Metric Summary Strip */
+.cp-stat-box {
+    background-color: var(--cp-surface);
+    border: 1px solid var(--cp-border);
+    border-radius: 4px;
+    padding: 0.85rem 1rem;
+}
+
+.cp-stat-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--cp-text-muted);
+    font-weight: 600;
+}
+
+.cp-stat-value {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--cp-navy);
+    line-height: 1.25;
+    margin-top: 0.15rem;
+}
+
+/* Official Reference & Enrollment Numbers */
+.cp-ref-code {
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--cp-navy);
+    background-color: var(--cp-navy-soft);
+    border: 1px solid #D3DCEB;
+    padding: 0.15rem 0.45rem;
+    border-radius: 3px;
+    white-space: nowrap;
+}
+
+/* ERP Table Styling */
+.cp-table {
+    margin-bottom: 0;
+}
+
+.cp-table thead th {
+    background-color: #F8FAFC;
+    color: #334155;
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+    border-bottom: 1px solid var(--cp-border-strong);
+    padding: 0.7rem 0.85rem;
+    white-space: nowrap;
+}
+
+.cp-table tbody td {
+    padding: 0.8rem 0.85rem;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--cp-border);
+}
+
+.cp-table tbody tr:hover {
+    background-color: #F8FAFC;
+}
+
+/* Pinned Notice Row Emphasis */
+.cp-row-pinned {
+    background-color: var(--cp-pin-bg) !important;
+}
+
+.cp-row-pinned td:first-child {
+    box-shadow: inset 3px 0 0 var(--cp-pin-border);
+}
+
+.cp-badge-pinned {
+    background-color: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #F59E0B;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 0.15rem 0.45rem;
+    border-radius: 3px;
+}
+
+.cp-badge-dept {
+    background-color: #EFF6FF;
+    color: #1E40AF;
+    border: 1px solid #BFDBFE;
+    font-weight: 500;
+    font-size: 0.78rem;
+}
+
+.cp-badge-cat {
+    background-color: #F1F5F9;
+    color: #334155;
+    border: 1px solid #CBD5E1;
+    font-weight: 500;
+    font-size: 0.78rem;
+}
+
+.cp-badge-unread {
+    background-color: #ECFDF5;
+    color: #065F46;
+    border: 1px solid #A7F3D0;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.cp-badge-read {
+    background-color: #F8FAFC;
+    color: #64748B;
+    border: 1px solid #E2E8F0;
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+/* Primary Academic Navy Buttons */
+.btn-navy {
+    background-color: var(--cp-navy);
+    border-color: var(--cp-navy);
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+.btn-navy:hover, .btn-navy:focus {
+    background-color: var(--cp-navy-dark);
+    border-color: var(--cp-navy-dark);
+    color: #FFFFFF;
+}
+
+.btn-outline-navy {
+    color: var(--cp-navy);
+    border-color: var(--cp-navy);
+    background-color: #FFFFFF;
+    font-weight: 500;
+}
+
+.btn-outline-navy:hover {
+    background-color: var(--cp-navy);
+    color: #FFFFFF;
+}
+
+/* Formal Circular Modal Letterhead */
+.cp-circular-sheet {
+    border: 1px solid var(--cp-border-strong);
+    background-color: #FFFFFF;
+    padding: 1.5rem;
+}
+
+.cp-circular-letterhead {
+    border-bottom: 2px solid var(--cp-navy);
+    padding-bottom: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.cp-circular-body {
+    white-space: pre-line;
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: #1E293B;
+}
+
+/* Login Page Card */
+.cp-login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
+
+.cp-login-card {
+    max-width: 470px;
+    width: 100%;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border: 1px solid var(--cp-border-strong);
+    border-radius: 4px;
+}
+
+.cp-login-banner {
+    background-color: var(--cp-navy);
+    color: #FFFFFF;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 3px solid var(--cp-gold-rule);
+    border-radius: 3px 3px 0 0;
+}
+
+/* Subtle Progress Bar for Reports */
+.cp-progress {
+    height: 8px;
+    background-color: #E2E8F0;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.cp-progress-bar {
+    height: 100%;
+    background-color: var(--cp-navy);
+}
+
+/* Print Layout for Circular Modal */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #circularModal, #circularModal * {
+        visibility: visible;
+    }
+    #circularModal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+    .no-print {
+        display: none !important;
+    }
+}
